@@ -17,7 +17,7 @@ train, val, test = pd.read_csv("train_val_test_data/train.csv"), pd.read_csv("tr
 features = [c for c in train.columns if c not in ["date", "target", "high", "low"]]
 categoricals = ["product", "origin", "series"]
 
-# same data prep as the NN for consitency -> one hot encode, fill blanks with the training median
+# same data prep as the NN for consistency -> one hot encode, fill blanks with the training median
 columns = pd.get_dummies(train[features], columns=categoricals).columns
 # prep function ensures identical input columns for each of train, val, test
 def prep(df):

@@ -4,7 +4,7 @@
 import pandas as pd
 
 
-RAW_PATH = "initial_data/toyosu_fish_prices.csv" # from  tuna_datapull.py
+RAW_PATH = "initial_data/toyosu_fish_prices.csv" # from tuna_datapull.py
 OUT_PATH = "initial_data/toyosu_fish_mid_en.csv"
 
 SIZE_CLASS = {
