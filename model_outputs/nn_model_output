@@ -1,0 +1,14 @@
+q=0.1 best params: {'dropout': 0.2, 'layers': 1, 'learning_rate': 0.001, 'units': 32} | epochs: 43
+q=0.5 best params: {'dropout': 0.2, 'layers': 3, 'learning_rate': 0.001, 'units': 32} | epochs: 50
+q=0.9 best params: {'dropout': 0.2, 'layers': 3, 'learning_rate': 0.001, 'units': 32} | epochs: 48
+
+test: n = 1466
+  MAE   0.0885
+  RMSE  0.1741
+  direction (all days)          61.9%
+  direction (only when moved)   61.3%
+  80% interval coverage         86.6%
+  avg interval width            0.2815
+  pinball loss q=0.1           0.0188
+  pinball loss q=0.5           0.0442
+  pinball loss q=0.9           0.0241

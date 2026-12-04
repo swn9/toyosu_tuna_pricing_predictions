@@ -1,0 +1,27 @@
+q=0.1 best params: {'learning_rate': 0.05, 'max_depth': 2, 'min_child_weight': 1, 'subsample': 0.7} | trees: 923
+q=0.5 best params: {'learning_rate': 0.1, 'max_depth': 4, 'min_child_weight': 1, 'subsample': 1.0} | trees: 138
+q=0.9 best params: {'learning_rate': 0.05, 'max_depth': 3, 'min_child_weight': 20, 'subsample': 0.7} | trees: 639
+
+test: n = 1466
+  MAE   0.0872
+  RMSE  0.1749
+  direction (all days)          67.0%
+  direction (only when moved)   67.3%
+  80% interval coverage         81.4%
+  avg interval width            0.2645
+  pinball loss q=0.1           0.0178
+  pinball loss q=0.5           0.0436
+  pinball loss q=0.9           0.0240
+
+Top features:
+ gap_to_mean30                           0.085
+gap_to_mean90                           0.057
+origin_Miyagi                           0.039
+series_bluefin tuna (fresh) | Miyagi    0.034
+return_today                            0.033
+volume_lag1                             0.032
+cv_30                                   0.031
+mid_vs_mean30                           0.027
+mid_min_30D                             0.027
+mid_max_30D                             0.027
+dtype: float32

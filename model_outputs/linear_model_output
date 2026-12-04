@@ -1,0 +1,14 @@
+q=0.1 best params: {'alpha': 0.001}
+q=0.5 best params: {'alpha': 0.001}
+q=0.9 best params: {'alpha': 0.001}
+
+test: n = 1466
+  MAE   0.0891
+  RMSE  0.1707
+  direction (all days)          63.0%
+  direction (only when moved)   62.4%
+  80% interval coverage         78.9%
+  avg interval width            0.2903
+  pinball loss q=0.1           0.0191
+  pinball loss q=0.5           0.0445
+  pinball loss q=0.9           0.0235
